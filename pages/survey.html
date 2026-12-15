@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Survey | Underground Sound</title>
+    
+    <link rel="icon" type="image/png" href="../images/favicon.jpeg">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Rubik+Glitch&family=Michroma&family=Space+Grotesk&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="../styles/site.css">
+
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-black sticky-top">
+        <div class="container">
+
+            <a class="navbar-brand" href="home.html">
+                Underground Sound
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarMenu"
+                aria-controls="navbarMenu"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarMenu">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="home.html">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="artists.html">Artists</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="albums.html">Albums</a>
+                    </li>
+
+                    <li class="nav-item dropdown">
+
+                        <a class="nav-link dropdown-toggle"
+                           href="#" role="button"
+                           data-bs-toggle="dropdown"
+                           aria-expanded="false">
+                            Explore
+                        </a>
+
+                        <ul class="dropdown-menu dropdown-menu-dark">
+
+                            <li>
+                                <a class="dropdown-item" href="culture.html">Culture</a>
+                            </li>
+
+                            <li>
+                                <a class="dropdown-item" href="fashion.html">Fashion</a>
+                            </li>
+
+                            <li>
+                                <a class="dropdown-item" href="gallery.html">Gallery</a>
+                            </li>
+
+                            <li>
+                                <a class="dropdown-item" href="discography.html">Discography</a>
+                            </li>
+
+                        </ul>
+
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active"
+                           href="survey.html"
+                           aria-current="page">Survey</a>
+                    </li>
+
+                </ul>
+
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="survey-header text-center">
+
+        <div class="container">
+
+            <h1>YOUR UNDERGROUND TASTE</h1>
+
+            <p class="lead">
+                Tell us what you're listening to.
+            </p>
+
+        </div>
+
+    </header>
+
+    <!-- Main Content -->
+    <main class="container py-5">
+
+        <section class="survey-container">
+
+            <h2>Music Preference Survey</h2>
+
+            <p>Share your favorite artists, albums and music styles.</p>
+
+            <form id="musicSurvey">
+
+                <!-- Favorite Artist -->
+                <div class="mb-4">
+
+                    <label for="artist" class="form-label">
+                        Favorite Underground Artist
+                    </label>
+
+                    <select id="artist" name="artist"
+                            class="form-select" required>
+
+                        <option value="">Select an artist</option>
+                        <option>Ken Carson</option>
+                        <option>Destroy Lonely</option>
+                        <option>Che</option>
+                        <option>OsamaSon</option>
+                        <option>Nettspend</option>
+                        <option>Hardrock</option>
+                        <option>Summrs</option>
+                        <option value="other">Other</option>
+
+                    </select>
+
+                    <div id="otherArtistBox" class="mt-3" hidden>
+
+    <label for="otherArtist" class="form-label">
+        Who is your favorite artist?
+    </label>
+
+    <input type="text"
+           id="otherArtist"
+           name="otherArtist"
+           class="form-control"
+           placeholder="Enter artist name">
+
+</div>
+
+                </div>
+
+                <!-- Favorite Album -->
+                <div class="mb-4">
+
+                    <label for="album" class="form-label">
+                        Favorite Album
+                    </label>
+
+                    <input type="text"
+                           id="album"
+                           name="album"
+                           class="form-control"
+                           placeholder="Enter your favorite album"
+                           required>
+
+                </div>
+
+                <!-- Listening Frequency -->
+                <fieldset class="mb-4">
+
+                    <legend class="fs-6">
+                        How often do you listen to underground rap?
+                    </legend>
+
+                    <div class="form-check">
+
+                        <input type="radio"
+                               id="daily"
+                               name="frequency"
+                               value="Daily"
+                               class="form-check-input"
+                               required>
+
+                        <label for="daily" class="form-check-label">
+                            Daily
+                        </label>
+
+                    </div>
+
+                    <input type="radio"
+                               id="Weekly"
+                               name="frequency"
+                               value="Weekly"
+                               class="form-check-input"
+                               required>
+
+                        <label for="Weekly" class="form-check-label">
+                            Weekly
+                        </label>
+
+                        <input type="radio"
+                               id="Occasionally"
+                               name="frequency"
+                               value="Occasionally"
+                               class="form-check-input"
+                               required>
+
+                        <label for="Occasionally" class="form-check-label">
+                            Occasionally
+                        </label>
+
+                </fieldset>
+
+                <!-- Favorite Music Styles -->
+                <fieldset class="mb-4">
+
+                    <legend class="fs-6">
+                        Favorite Music Styles
+                    </legend>
+
+                    <div class="form-check">
+
+                        <input type="checkbox"
+                               id="rage"
+                               name="genre"
+                               value="Rage"
+                               class="form-check-input">
+
+                        <label for="rage" class="form-check-label">
+                            Rage
+                        </label>
+
+                    </div>
+
+                    <div class="form-check">
+
+                        <input type="checkbox"
+                               id="Plugnb"
+                               name="genre"
+                               value="Plugnb"
+                               class="form-check-input">
+
+                        <label for="Plugnb" class="form-check-label">
+                            Plugnb
+                        </label>
+
+                    </div>
+
+                    <div class="form-check">
+
+                        <input type="checkbox"
+                               id="Melodic"
+                               name="genre"
+                               value="Melodic"
+                               class="form-check-input">
+
+                        <label for="Melodic" class="form-check-label">
+                            Melodic
+                        </label>
+
+                    </div>
+
+                    <div class="form-check">
+
+                        <input type="checkbox"
+                               id="Trap"
+                               name="genre"
+                               value="Trap"
+                               class="form-check-input">
+
+                        <label for="Trap" class="form-check-label">
+                            Trap
+                        </label>
+
+                    </div>
+                </fieldset>
+
+                <!-- Streaming Platform -->
+<div class="mb-4">
+
+    <label for="platform" class="form-label">
+        Preferred Streaming Platform
+    </label>
+
+    <select id="platform"
+            name="platform"
+            class="form-select"
+            required>
+
+        <option value="">Select a platform</option>
+        <option value="Spotify">Spotify</option>
+        <option value="Apple Music">Apple Music</option>
+        <option value="SoundCloud">SoundCloud</option>
+        <option value="YouTube">YouTube</option>
+        <option value="Audiomack">Audiomack</option>
+        <option value="Tidal">Tidal</option>
+        <option value="Other">Other</option>
+
+    </select>
+
+</div>
+
+                <!-- Daily Listening Hours -->
+<div class="mb-4">
+
+    <label for="hours" class="form-label">
+        How many hours do you listen to music daily?
+    </label>
+
+    <input type="number"
+           id="hours"
+           name="hours"
+           class="form-control"
+           min="0"
+           max="24"
+           step="0.5"
+           placeholder="Enter listening hours"
+           required>
+
+</div>
+
+                <!-- Favorite Artwork Color -->
+<div class="mb-4">
+
+    <label for="color" class="form-label">
+        Favorite Album Artwork Color
+    </label>
+
+    <input type="color"
+           id="color"
+           name="color"
+           class="form-control form-control-color"
+           value="#650d26">
+
+</div>
+
+                <!-- Discovery Date -->
+<div class="mb-4">
+
+    <label for="discovery" class="form-label">
+        When did you discover underground rap?
+    </label>
+
+    <input type="date"
+           id="discovery"
+           name="discovery"
+           class="form-control">
+
+</div>
+
+                <div class="mb-4">
+
+    <label for="rating" class="form-label">
+        How much do you enjoy underground rap?
+    </label>
+
+    <div class="rating-container">
+
+        <output id="ratingValue" for="rating">5</output>
+
+        <input type="range"
+               id="rating"
+               name="rating"
+               class="form-range"
+               min="1"
+               max="10"
+               value="5">
+
+    </div>
+
+    <div class="d-flex justify-content-between">
+        <span>1 - Not Much</span>
+        <span>10 - Love It</span>
+    </div>
+
+</div>
+
+                <!-- Artist Recommendation -->
+                <div class="mb-4">
+
+                    <label for="recommendation" class="form-label">
+                        Recommend an Artist or Album
+                    </label>
+
+                    <textarea id="recommendation"
+                              name="recommendation"
+                              class="form-control"
+                              rows="4"
+                              placeholder="Enter your recommendation"></textarea>
+
+                </div>
+
+                <!-- Form Buttons -->
+                <button type="submit" class="btn artist-button">
+                    Submit Survey
+                </button>
+
+                <button type="reset" class="btn btn-secondary">
+                    Reset
+                </button>
+
+            </form>
+
+            <!-- Survey Results -->
+            <div id="surveyResults"
+                 class="mt-4"
+                 aria-live="polite">
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white text-center py-4">
+
+        <p>2026 Underground Sound</p>
+
+        <a href="home.html" class="text-white">
+            Return to Home
+        </a>
+
+    </footer>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JavaScript -->
+   <script src="../scripts/form.js"></script>
+
+</body>
+
+</html>

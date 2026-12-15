@@ -1,0 +1,403 @@
+
+body {
+    background-color: #101010;
+    color: white;
+}
+
+header {
+    background: linear-gradient(135deg, #000000, #650d26);
+}
+
+h1 {
+    font-size: 50px;
+    font-weight: bold;
+}
+
+h2 {
+    margin-bottom: 20px;
+}
+
+.card {
+    background-color: #242424;
+    color: white;
+    height: 100%;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card-img-top {
+    height: 300px;
+    object-fit: cover;
+}
+
+.album-cover {
+    width: 250px;
+    border-radius: 10px;
+}
+
+.culture-image {
+    width: 600px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.nav-link:hover {
+    color: red !important;
+}
+
+footer {
+    margin-top: 30px;
+}
+
+/* Artist page header */
+.artist-header {
+    background: linear-gradient(135deg, #000000, #650d26);
+    color: white;
+    padding: 60px 20px;
+}
+
+/* Artist cards */
+.artist-card {
+    background-color: #181818;
+    color: white;
+    border: 1px solid #650d26;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Artist card hover animation */
+.artist-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(150, 20, 60, 0.4);
+}
+
+/* Consistent artist image sizes */
+.artist-image {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+}
+
+/* Artist headings */
+.artist-card .card-title {
+    color: #ffffff;
+    font-weight: bold;
+}
+
+/* Artist information section */
+.artist-info {
+    background-color: #181818;
+    border-left: 5px solid #a32249;
+}
+
+/* Custom button */
+.artist-button {
+    background-color: #801536;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 6px;
+}
+
+.artist-button:hover {
+    background-color: #a32249;
+    color: white;
+}
+
+/* Keyboard accessibility */
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid white;
+    outline-offset: 4px;
+}
+
+/* Mobile adjustments */
+@media (max-width: 576px) {
+    .artist-image {
+        height: 280px;
+    }
+
+    .artist-header h1 {
+        font-size: 2rem;
+    }
+}
+
+/* Reduced motion accessibility */
+@media (prefers-reduced-motion: reduce) {
+    .artist-card {
+        transition: none;
+    }
+
+    .artist-card:hover {
+        transform: none;
+    }
+}
+/* Body text */
+body {
+    font-family: 'Space Grotesk', sans-serif;
+}
+
+/* Website logo and main titles */
+.navbar-brand, h1 {
+    font-family: 'Rubik Glitch', sans-serif;
+    font-weight: 400;
+    letter-spacing: 2px;
+}
+
+/* Section headings and artist names */
+h2, h3, h4, .card-title {
+    font-family: 'Michroma', sans-serif;
+    letter-spacing: 1px;
+}
+
+/* Navigation */
+.nav-link {
+    font-family: 'Space Grotesk', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.navbar-brand {
+    font-size: 24px;
+}
+
+.artist-header h1 {
+    font-size: clamp(2.5rem, 6vw, 5rem);
+}
+
+.artist-card .card-title {
+    font-size: 22px;
+}
+/* Album page header */
+.album-header {
+    background: linear-gradient(135deg, #000000, #650d26);
+    color: white;
+    padding: 70px 20px;
+}
+
+.album-header h1 {
+    font-family: 'Rubik Glitch', sans-serif;
+    font-size: clamp(2rem, 6vw, 4rem);
+}
+
+/* Album cards */
+.album-card {
+    background-color: #181818;
+    color: white;
+    border: 1px solid #650d26;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+/* Square album covers */
+.album-cover {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+}
+
+/* Hover effect */
+.album-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 20px #650d26;
+}
+
+/* Album titles */
+.album-card h3 {
+    font-family: 'Michroma', sans-serif;
+    font-size: 20px;
+}
+
+/* Album ranking */
+.album-ranking {
+    background-color: #181818;
+    border-left: 5px solid #a32249;
+}
+
+.album-ranking li {
+    padding: 8px;
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    .album-card {
+        transition: none;
+    }
+
+    .album-card:hover {
+        transform: none;
+    }
+}
+/* Gallery header */
+.gallery-header {
+    background: linear-gradient(135deg, black, #650d26);
+    color: white;
+    padding: 100px 20px;
+}
+
+.gallery-header h1 {
+    font-family: 'Rubik Glitch', sans-serif;
+    font-size: clamp(2rem, 6vw, 5rem);
+}
+
+/* Gallery cards */
+.gallery-card {
+    background-color: #181818;
+    border: 1px solid #650d26;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Artist images */
+.gallery-image {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+/* Album images */
+.gallery-album {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+/* Concert images */
+.gallery-concert {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+/* Image hover effect */
+.gallery-card a {
+    display: block;
+    overflow: hidden;
+}
+
+.gallery-card img:hover {
+    transform: scale(1.08);
+    cursor: zoom-in;
+}
+
+/* Image captions */
+.gallery-card figcaption {
+    color: white;
+    text-align: center;
+    font-family: 'Michroma', sans-serif;
+    font-size: 14px;
+    padding: 15px;
+}
+
+/* Keyboard accessibility */
+.gallery-card a:focus-visible {
+    outline: 3px solid #ef789b;
+    outline-offset: -3px;
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    .gallery-card img {
+        transition: none;
+    }
+
+    .gallery-card img:hover {
+        transform: none;
+    }
+}
+/* Fashion Header */
+.fashion-header {
+    background: linear-gradient(135deg, black, #650d26);
+    color: white;
+    padding: 100px 20px;
+}
+
+.fashion-header h1 {
+    font-family: 'Rubik Glitch', sans-serif;
+    font-size: clamp(2rem, 6vw, 5rem);
+}
+
+/* Fashion Images */
+.fashion-image {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border: 2px solid #650d26;
+    border-radius: 10px;
+}
+
+/* Fashion Cards */
+.fashion-card {
+    background-color: #181818;
+    color: white;
+    border: 1px solid #650d26;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.fashion-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 20px #650d26;
+}
+
+.fashion-portrait {
+    height: 350px;
+    object-fit: cover;
+}
+
+/* Fashion Brands */
+.fashion-brands {
+    background-color: #181818;
+    color: white;
+    padding: 30px;
+    border-left: 5px solid #650d26;
+    border-radius: 8px;
+}
+
+.fashion-brands li {
+    padding: 10px;
+}
+
+/* Mobile Layout */
+@media (max-width: 576px) {
+    .fashion-image {
+        height: 300px;
+    }
+}
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+    .fashion-card {
+        transition: none;
+    }
+
+    .fashion-card:hover {
+        transform: none;
+    }
+}
+.rating-container {
+    position: relative;
+    padding-top: 45px;
+}
+
+#ratingValue {
+    position: absolute;
+    top: 0;
+    transform: translateX(-50%);
+    background-color: #650d26;
+    color: white;
+    padding: 5px 12px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+#rating {
+    width: 100%;
+}
