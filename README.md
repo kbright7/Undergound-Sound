@@ -38,7 +38,7 @@ The purpos of this website is to enlighten and inform user of the underground ra
 
 ## Live Website
 
-[Visit Underground Sound](INSERT-GITHUB-PAGES-URL)
+[Visit Underground Sound](https://kbright7.github.io/Undergound-Sound/)
 
 ## Project Structure
 
